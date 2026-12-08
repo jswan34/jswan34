@@ -8,7 +8,7 @@ Former Restauranteur turned IT Support and Cybersecurity student.
 ### 🛡️ Security Projects
 * **[IAM Homelab](https://github.com/jswan34/iam-homelab)** - My dive into creating a full Active Directory and syncing it with Entra ID, showcasing the JML cycle and PowerShell scripting for a fictional company.
 * **[TryHackMe Rooms](https://github.com/jswan34/THM_Rooms)** – A variety of CTFs, investigations, and other writeups on rooms I've completed with PDF (for easy reading and pictures) and code based uploads.
-* **[Other Projects](https://github.com/jswan34/Other_Projects)** - Other projects I've been working on, such as with Entra ID and a Cyber Threat Intel Writeup on LAPSUS$
+* **[Other Projects](https://github.com/jswan34/Other_Projects)** - Other projects I've been working on, such as a Cyber Threat Intel Writeup on LAPSUS$
 
 ---
 
