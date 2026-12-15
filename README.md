@@ -1,14 +1,14 @@
 # Hi, I'm Justin 👋
-Former Restauranteur turned IT Support and Cybersecurity student. 
+Former Restauranteur turned IT Support and Cybersecurity Analyst 
 
 📫 **Connect with me:** [Email](mailto:j.swanson34@pm.me) | [LinkedIn](https://www.linkedin.com/in/justin-swanson-079319424/)
 
 ---
 
 ### 🛡️ Security Projects
-* **[IAM Homelab](https://github.com/jswan34/iam-homelab)** - My dive into creating a full Active Directory and syncing it with Entra ID, showcasing the JML cycle and PowerShell scripting for a fictional company.
-* **[TryHackMe Rooms](https://github.com/jswan34/THM_Rooms)** – A variety of CTFs, investigations, and other writeups on rooms I've completed with PDF (for easy reading and pictures) and code based uploads.
-* **[Other Projects](https://github.com/jswan34/Other_Projects)** - Other projects I've been working on, such as a Cyber Threat Intel Writeup on LAPSUS$
+* **[IAM Homelab](https://github.com/jswan34/iam-homelab)** - My dive into creating a full Active Directory and syncing it with Entra ID, showcasing the JML cycle for a fictional company of 10 members and 4 departments. Initial setup with light Powershell scripting to enforcing a password policy and enabling MFA, moving users around, and finally decommissioning a user and ensuring their account was no longer accessible.
+* **[TryHackMe Rooms](https://github.com/jswan34/THM_Rooms)** – A variety of CTFs, investigations, and other writeups on rooms I've completed with attached PDFs for easier reading and screenshots.
+* **[Other Projects](https://github.com/jswan34/Other_Projects)** - Other projects I've been working on, such as: handling SOC-1 analyst tickets and proving benign or malicious attacks and connecting them to the MITRE-ATT&CK frameworks, or a Cyber Threat Intel Writeup on LAPSUS$.
 
 ---
 
