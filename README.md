@@ -1,7 +1,7 @@
 # Hi, I'm Justin 👋
 Former Restauranteur turned IT Support and Cybersecurity Analyst
 
-After 2 decades in hospitality, I turned my love of learning and interest in technology toward Cybersecurity - not only providing excellent service to my clients and customers but helping to protect them in a rapidly changing digital world.
+After two decades in hospitality, I turned my love of learning and interest in technology toward Cybersecurity - not only providing excellent service to my clients and customers but helping to protect them in a rapidly changing digital world.
 
 📫 **Connect with me:** [Email](mailto:j.swanson34@pm.me) | [LinkedIn](https://www.linkedin.com/in/justin-swanson-079319424/)
 
