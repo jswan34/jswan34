@@ -3,9 +3,9 @@ Former Restauranteur turned IT Support and Cybersecurity Analyst
 
 After two decades in hospitality, I turned my love of learning and interest in technology toward tech and cybersecurity - not only providing excellent service to my clients and customers but helping them solve their issues and protect them in a rapidly changing world.
 
-Here you'll find my hands-on labs and write-ups covering **Active Directory & Entra ID**, **log analysis**, and **security investigations** focused on documenting the steps clearly so they're easy to follow and repeat.
+Here you'll find my hands-on labs and write-ups focused on documenting the steps clearly so they're easy to follow and repeat.
 
-*Quick note: I occasionally use AI to help with crafting scripts, but all the troubleshooting, log analysis, and configuration are done by hand.*
+*Quick note: AI has rapidly changed the domain of cybersecurity, streamlining attack paths and automating much of the defensive side. I understand that as a student of the field that my use of AI should be taken with a grain of salt. I firmly believe in using the tools we have available to enhance our capabilities, but not to discredit our own learning journeys. Therefore I limit my use of AI to helping write/modify scripts, but I like to verify and do the rest of the analysis and work by hand to better entrench myself in the tools and terminology used on a daily basis by the professionals.*
 
 📫 **Connect with me:** [Email](mailto:j.swanson34@pm.me) | [LinkedIn](https://www.linkedin.com/in/jswan34/)
 
