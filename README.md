@@ -40,5 +40,5 @@ Here you'll find my hands-on labs and write-ups focused on documenting the steps
 
 **Continuous Learning:**
 
-* [TryHackMe Profile](https://tryhackme.com/p/Rathphd) | Top 3%
-* [ServiceDesk Simulator](https://servicedesk-simulator.com/) | Finished 25 tickets
+* [TryHackMe Profile](https://tryhackme.com/p/Rathphd) | Top 2%
+* [ServiceDesk Simulator](https://servicedesk-simulator.com/) | Completed 50 tickets
